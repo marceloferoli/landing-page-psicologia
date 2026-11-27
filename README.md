@@ -1,4 +1,4 @@
-# Landing Page - Dra. Helena Martins (Psicologia Clínica)
+# Landing Page - Dra. Regina Teixeira (Psicologia Clínica)
 
 Landing page responsiva desenvolvida com **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, projetada para conversão de pacientes e campanhas de tráfego pago (Google Ads).
 
